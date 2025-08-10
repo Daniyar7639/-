@@ -1,0 +1,14 @@
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\bin\Debug\net8.0\MyFirstPro.exe
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\bin\Debug\net8.0\MyFirstPro.deps.json
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\bin\Debug\net8.0\MyFirstPro.runtimeconfig.json
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\bin\Debug\net8.0\MyFirstPro.dll
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\bin\Debug\net8.0\MyFirstPro.pdb
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.AssemblyInfoInputs.cache
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.AssemblyInfo.cs
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.dll
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\refint\MyFirstPro.dll
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.pdb
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\MyFirstPro.genruntimeconfig.cache
+C:\Users\Asus\source\repos\MyFirstPro\MyFirstPro\obj\Debug\net8.0\ref\MyFirstPro.dll
